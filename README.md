@@ -275,7 +275,7 @@ ORDER BY Profit DESC;
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Component | Technology |
 |---|---|
@@ -369,7 +369,7 @@ Supermarket-Sales-Analytics/
 ## Support & Contact
 
 **Project Author:** Mohamed Fouad  
-**Role:** Data Analyst  
+**Role:** BI & Analytics Engineer  
 **Email:** m.fouad.business002@gmail.com  
 **LinkedIn:** [Mohamed Fouad](https://linkedin.com/in/mohamed-fouad-88608424b)  
 **GitHub:** [@mohamedfouad00](https://github.com/mohamedfouad00)
